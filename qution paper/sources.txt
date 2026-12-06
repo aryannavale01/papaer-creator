@@ -1,0 +1,23 @@
+Past question papers - source manifest
+Official NTA 2020 paper: https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021543.pdf
+Official NTA 2020 final answer key: https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf
+Official NTA 2020 advance answer key: http://www.nta.ac.in/Download/Notice/Notice_20200926075405.pdf
+
+NEET_2026_ReExamination_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/re-neet-2026/en.pdf, 58, 75078, 8125495
+NEET_2026_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2026/en.pdf, 58, 80915, 6053893
+NEET_2025_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2025/en.pdf, 60, 80450, 7426715
+NEET_2024_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2024/en.pdf, 69, 88745, 10079468
+NEET_2023_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2023/en.pdf, 65, 86102, 7144055
+NEET_2022_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2022/en.pdf, 61, 90818, 6936641
+NEET_2021_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2021/en.pdf, 67, 80998, 3747273
+NEET_2019_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2019/en.pdf, 49, 66714, 2857072
+NEET_2018_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2018/en.pdf, 44, 65237, 2504040
+NEET_2017_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2017/en.pdf, 46, 63798, 2601676
+NEET_2016_Phase1_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2016-phase-1/en.pdf, 40, 66116, 2236532
+AIPMT_2015_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/aipmt-2015/en.pdf, 42, 61576, 2300421
+AIPMT_2014_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/aipmt-2014/en.pdf, 48, 61846, 2865524
+NEET_2013_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/neet-2013/en.pdf, 48, 64590, 2930037
+AIPMT_2012_Mains_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/aipmt-2012-mains/en.pdf, 37, 48467, 2059724
+AIPMT_2011_Mains_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/aipmt-2011-mains/en.pdf, 36, 47823, 1952890
+AIPMT_2010_Mains_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/aipmt-2010-mains/en.pdf, 39, 52919, 2317448
+AIPMT_2009_English.pdf, https://pdf.questions.examgoal.com/download/paper/medical/neet/aipmt-2009/en.pdf, 46, 65730, 2738432
