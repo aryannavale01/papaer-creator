@@ -1,0 +1,274 @@
+{
+  "_note": "Chapter list = NCERT Class 11 + 12 chapter names (the same names most PYQ books use). It is based on the older, un-rationalised NCERT books because 25-30 years of papers contain questions from those chapters. Questions from chapters that are no longer in the current NEET syllabus are still stored; mark them with status 'out_of_syllabus' (edit_questions.py) so they are never put in a paper. You can add or rename chapters by copying this file into the data folder (neet_data/chapters.json) and editing the copy.",
+  "subjects": {
+    "Physics": [
+      "Physical World",
+      "Units and Measurements",
+      "Motion in a Straight Line",
+      "Motion in a Plane",
+      "Laws of Motion",
+      "Work, Energy and Power",
+      "System of Particles and Rotational Motion",
+      "Gravitation",
+      "Mechanical Properties of Solids",
+      "Mechanical Properties of Fluids",
+      "Thermal Properties of Matter",
+      "Thermodynamics",
+      "Kinetic Theory",
+      "Oscillations",
+      "Waves",
+      "Electric Charges and Fields",
+      "Electrostatic Potential and Capacitance",
+      "Current Electricity",
+      "Moving Charges and Magnetism",
+      "Magnetism and Matter",
+      "Electromagnetic Induction",
+      "Alternating Current",
+      "Electromagnetic Waves",
+      "Ray Optics and Optical Instruments",
+      "Wave Optics",
+      "Dual Nature of Radiation and Matter",
+      "Atoms",
+      "Nuclei",
+      "Semiconductor Electronics"
+    ],
+    "Chemistry": [
+      "Some Basic Concepts of Chemistry",
+      "Structure of Atom",
+      "Classification of Elements and Periodicity in Properties",
+      "Chemical Bonding and Molecular Structure",
+      "States of Matter",
+      "Thermodynamics",
+      "Equilibrium",
+      "Redox Reactions",
+      "Hydrogen",
+      "The s-Block Elements",
+      "The p-Block Elements (Class 11)",
+      "Organic Chemistry: Some Basic Principles and Techniques",
+      "Hydrocarbons",
+      "Environmental Chemistry",
+      "The Solid State",
+      "Solutions",
+      "Electrochemistry",
+      "Chemical Kinetics",
+      "Surface Chemistry",
+      "General Principles and Processes of Isolation of Elements",
+      "The p-Block Elements (Class 12)",
+      "The d- and f-Block Elements",
+      "Coordination Compounds",
+      "Haloalkanes and Haloarenes",
+      "Alcohols, Phenols and Ethers",
+      "Aldehydes, Ketones and Carboxylic Acids",
+      "Amines",
+      "Biomolecules",
+      "Polymers",
+      "Chemistry in Everyday Life"
+    ],
+    "Biology": [
+      "The Living World",
+      "Biological Classification",
+      "Plant Kingdom",
+      "Animal Kingdom",
+      "Morphology of Flowering Plants",
+      "Anatomy of Flowering Plants",
+      "Structural Organisation in Animals",
+      "Cell: The Unit of Life",
+      "Biomolecules",
+      "Cell Cycle and Cell Division",
+      "Transport in Plants",
+      "Mineral Nutrition",
+      "Photosynthesis in Higher Plants",
+      "Respiration in Plants",
+      "Plant Growth and Development",
+      "Digestion and Absorption",
+      "Breathing and Exchange of Gases",
+      "Body Fluids and Circulation",
+      "Excretory Products and Their Elimination",
+      "Locomotion and Movement",
+      "Neural Control and Coordination",
+      "Chemical Coordination and Integration",
+      "Reproduction in Organisms",
+      "Sexual Reproduction in Flowering Plants",
+      "Human Reproduction",
+      "Reproductive Health",
+      "Principles of Inheritance and Variation",
+      "Molecular Basis of Inheritance",
+      "Evolution",
+      "Human Health and Disease",
+      "Strategies for Enhancement in Food Production",
+      "Microbes in Human Welfare",
+      "Biotechnology: Principles and Processes",
+      "Biotechnology and Its Applications",
+      "Organisms and Populations",
+      "Ecosystem",
+      "Biodiversity and Conservation",
+      "Environmental Issues"
+    ]
+  },
+  "groups": {
+    "Physics": {
+      "Kinematics": ["Motion in a Straight Line", "Motion in a Plane"],
+      "Mechanics": [
+        "Motion in a Straight Line",
+        "Motion in a Plane",
+        "Laws of Motion",
+        "Work, Energy and Power",
+        "System of Particles and Rotational Motion",
+        "Gravitation"
+      ],
+      "Rotational Motion": ["System of Particles and Rotational Motion"],
+      "Properties of Matter": [
+        "Mechanical Properties of Solids",
+        "Mechanical Properties of Fluids",
+        "Thermal Properties of Matter"
+      ],
+      "Heat and Thermodynamics": [
+        "Thermal Properties of Matter",
+        "Thermodynamics",
+        "Kinetic Theory"
+      ],
+      "Oscillations and Waves": ["Oscillations", "Waves"],
+      "Electrostatics": [
+        "Electric Charges and Fields",
+        "Electrostatic Potential and Capacitance"
+      ],
+      "Magnetism": ["Moving Charges and Magnetism", "Magnetism and Matter"],
+      "EMI and AC": ["Electromagnetic Induction", "Alternating Current"],
+      "Optics": ["Ray Optics and Optical Instruments", "Wave Optics"],
+      "Modern Physics": [
+        "Dual Nature of Radiation and Matter",
+        "Atoms",
+        "Nuclei",
+        "Semiconductor Electronics"
+      ],
+      "Class 11 Physics": [
+        "Physical World", "Units and Measurements", "Motion in a Straight Line",
+        "Motion in a Plane", "Laws of Motion", "Work, Energy and Power",
+        "System of Particles and Rotational Motion", "Gravitation",
+        "Mechanical Properties of Solids", "Mechanical Properties of Fluids",
+        "Thermal Properties of Matter", "Thermodynamics", "Kinetic Theory",
+        "Oscillations", "Waves"
+      ],
+      "Class 12 Physics": [
+        "Electric Charges and Fields", "Electrostatic Potential and Capacitance",
+        "Current Electricity", "Moving Charges and Magnetism", "Magnetism and Matter",
+        "Electromagnetic Induction", "Alternating Current", "Electromagnetic Waves",
+        "Ray Optics and Optical Instruments", "Wave Optics",
+        "Dual Nature of Radiation and Matter", "Atoms", "Nuclei",
+        "Semiconductor Electronics"
+      ]
+    },
+    "Chemistry": {
+      "Physical Chemistry": [
+        "Some Basic Concepts of Chemistry", "Structure of Atom", "States of Matter",
+        "Thermodynamics", "Equilibrium", "Redox Reactions", "The Solid State",
+        "Solutions", "Electrochemistry", "Chemical Kinetics", "Surface Chemistry"
+      ],
+      "Inorganic Chemistry": [
+        "Classification of Elements and Periodicity in Properties",
+        "Chemical Bonding and Molecular Structure", "Hydrogen", "The s-Block Elements",
+        "The p-Block Elements (Class 11)", "The p-Block Elements (Class 12)",
+        "The d- and f-Block Elements", "Coordination Compounds",
+        "General Principles and Processes of Isolation of Elements",
+        "Environmental Chemistry"
+      ],
+      "Organic Chemistry": [
+        "Organic Chemistry: Some Basic Principles and Techniques", "Hydrocarbons",
+        "Haloalkanes and Haloarenes", "Alcohols, Phenols and Ethers",
+        "Aldehydes, Ketones and Carboxylic Acids", "Amines", "Biomolecules",
+        "Polymers", "Chemistry in Everyday Life"
+      ],
+      "p-Block Elements": [
+        "The p-Block Elements (Class 11)", "The p-Block Elements (Class 12)"
+      ],
+      "Class 11 Chemistry": [
+        "Some Basic Concepts of Chemistry", "Structure of Atom",
+        "Classification of Elements and Periodicity in Properties",
+        "Chemical Bonding and Molecular Structure", "States of Matter", "Thermodynamics",
+        "Equilibrium", "Redox Reactions", "Hydrogen", "The s-Block Elements",
+        "The p-Block Elements (Class 11)",
+        "Organic Chemistry: Some Basic Principles and Techniques", "Hydrocarbons",
+        "Environmental Chemistry"
+      ],
+      "Class 12 Chemistry": [
+        "The Solid State", "Solutions", "Electrochemistry", "Chemical Kinetics",
+        "Surface Chemistry", "General Principles and Processes of Isolation of Elements",
+        "The p-Block Elements (Class 12)", "The d- and f-Block Elements",
+        "Coordination Compounds", "Haloalkanes and Haloarenes",
+        "Alcohols, Phenols and Ethers", "Aldehydes, Ketones and Carboxylic Acids",
+        "Amines", "Biomolecules", "Polymers", "Chemistry in Everyday Life"
+      ]
+    },
+    "Biology": {
+      "Diversity of Life": [
+        "The Living World", "Biological Classification", "Plant Kingdom", "Animal Kingdom"
+      ],
+      "Plant Anatomy and Morphology": [
+        "Morphology of Flowering Plants", "Anatomy of Flowering Plants"
+      ],
+      "Cell Biology": [
+        "Cell: The Unit of Life", "Biomolecules", "Cell Cycle and Cell Division"
+      ],
+      "Plant Physiology": [
+        "Transport in Plants", "Mineral Nutrition", "Photosynthesis in Higher Plants",
+        "Respiration in Plants", "Plant Growth and Development"
+      ],
+      "Human Physiology": [
+        "Digestion and Absorption", "Breathing and Exchange of Gases",
+        "Body Fluids and Circulation", "Excretory Products and Their Elimination",
+        "Locomotion and Movement", "Neural Control and Coordination",
+        "Chemical Coordination and Integration"
+      ],
+      "Reproduction": [
+        "Reproduction in Organisms", "Sexual Reproduction in Flowering Plants",
+        "Human Reproduction", "Reproductive Health"
+      ],
+      "Genetics": [
+        "Principles of Inheritance and Variation", "Molecular Basis of Inheritance"
+      ],
+      "Biotechnology": [
+        "Biotechnology: Principles and Processes", "Biotechnology and Its Applications"
+      ],
+      "Ecology": [
+        "Organisms and Populations", "Ecosystem", "Biodiversity and Conservation",
+        "Environmental Issues"
+      ],
+      "Botany": [
+        "Plant Kingdom", "Morphology of Flowering Plants", "Anatomy of Flowering Plants",
+        "Transport in Plants", "Mineral Nutrition", "Photosynthesis in Higher Plants",
+        "Respiration in Plants", "Plant Growth and Development",
+        "Reproduction in Organisms", "Sexual Reproduction in Flowering Plants",
+        "Strategies for Enhancement in Food Production"
+      ],
+      "Zoology": [
+        "Animal Kingdom", "Structural Organisation in Animals",
+        "Digestion and Absorption", "Breathing and Exchange of Gases",
+        "Body Fluids and Circulation", "Excretory Products and Their Elimination",
+        "Locomotion and Movement", "Neural Control and Coordination",
+        "Chemical Coordination and Integration", "Human Reproduction",
+        "Reproductive Health", "Human Health and Disease", "Microbes in Human Welfare"
+      ],
+      "Class 11 Biology": [
+        "The Living World", "Biological Classification", "Plant Kingdom", "Animal Kingdom",
+        "Morphology of Flowering Plants", "Anatomy of Flowering Plants",
+        "Structural Organisation in Animals", "Cell: The Unit of Life", "Biomolecules",
+        "Cell Cycle and Cell Division", "Transport in Plants", "Mineral Nutrition",
+        "Photosynthesis in Higher Plants", "Respiration in Plants",
+        "Plant Growth and Development", "Digestion and Absorption",
+        "Breathing and Exchange of Gases", "Body Fluids and Circulation",
+        "Excretory Products and Their Elimination", "Locomotion and Movement",
+        "Neural Control and Coordination", "Chemical Coordination and Integration"
+      ],
+      "Class 12 Biology": [
+        "Reproduction in Organisms", "Sexual Reproduction in Flowering Plants",
+        "Human Reproduction", "Reproductive Health",
+        "Principles of Inheritance and Variation", "Molecular Basis of Inheritance",
+        "Evolution", "Human Health and Disease",
+        "Strategies for Enhancement in Food Production", "Microbes in Human Welfare",
+        "Biotechnology: Principles and Processes", "Biotechnology and Its Applications",
+        "Organisms and Populations", "Ecosystem", "Biodiversity and Conservation",
+        "Environmental Issues"
+      ]
+    }
+  }
+}
